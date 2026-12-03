@@ -1,8 +1,8 @@
 # Lab 4 Portfolio Presentation
 
 **Target length:** 8–10 minutes  
-**Presenter:** Anshdeep Singh  
-**Roll number:** 2601060158  
+**Presenter:** gaurvi  
+**Roll number:** 2601060150  
 **Section:** D  
 **Programme:** BCA, Artificial Intelligence & Data Science  
 **University:** K.R. Mangalam University, Gurugram  
@@ -12,7 +12,7 @@
 
 ## 0:00–1:00 — Introduction
 
-“Good morning/afternoon. I’m Anshdeep Singh, Roll No. 2601060158, Section D. I’m a BCA student in Artificial Intelligence and Data Science at K.R. Mangalam University. I’m especially interested in machine learning and data science. Today I’ll show my CSE103 lab work and the portfolio I’m building to organise my projects and learning goals.”
+“Good morning/afternoon. I’m gaurvi, Roll No. 2601060150, Section D. I’m a BCA student in Artificial Intelligence and Data Science at K.R. Mangalam University. I’m especially interested in machine learning and data science. Today I’ll show my CSE103 lab work and the portfolio I’m building to organise my projects and learning goals.”
 
 ## 1:00–3:00 — Profiles and Resume
 
@@ -44,9 +44,6 @@ Open your own Lab 2 folder and run your system-report script. Use the actual fil
 
 If `curl` and `jq` are available, run:
 
-```bash
-curl https://api.github.com/users/Anshdeeps1504 | jq '.name, .public_repos'
-```
 
 “`curl` sends a request to the GitHub API and receives JSON. `jq` selects the name and public repository count from that response.”
 
@@ -65,8 +62,6 @@ Tell one specific, real challenge you faced in a lab and how you worked through 
 ## 8:00–9:00 — Portfolio Website
 
 Open the live GitHub Pages site after it has been enabled. Expected address:
-
-`https://Anshdeeps1504.github.io/developer-portfolio/`
 
 “This portfolio brings together my introduction, projects, skills, roadmap, and links. I built the page with HTML and CSS and host it using GitHub Pages.”
 
