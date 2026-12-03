@@ -44,9 +44,3 @@ I am a BCA student specialising in Artificial Intelligence and Data Science. I a
 - [x] Created project documentation.
 - [ ] Develop Python projects.
 - [ ] Build an AI or Data Science project.
-
-## Connect With Me
-
-- GitHub: https://github.com/AnshdeepS1504
-- LinkedIn: https://www.linkedin.com/in/anshdeep-singh-4312a8412/
-- Email: anshdeeps1504@gmail.com
