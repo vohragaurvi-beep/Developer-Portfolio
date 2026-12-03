@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anshdeep Singh's student portfolio: CSE103 lab work, skills, learning roadmap, and coding progress.">
+  <title>Anshdeep Singh | Student Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --panel: #111c2f;
+      --panel-raised: #15243a;
+      --text: #edf3fb;
+      --muted: #a7b6ca;
+      --line: #263a55;
+      --accent: #72d6c4;
+      --accent-2: #93b7ff;
+      --max: 1040px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 50% -10%, #1a3150 0, var(--bg) 48rem);
+      color: var(--text);
+      font: 16px/1.65 Arial, Helvetica, sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: #b2f5e8; }
+    .wrap { width: min(var(--max), calc(100% - 36px)); margin-inline: auto; }
+    .topbar { border-bottom: 1px solid var(--line); background: #0b1220dc; }
+    nav { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { color: var(--text); font-weight: 700; text-decoration: none; letter-spacing: .02em; }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 18px; }
+    .navlinks a { color: var(--muted); font-size: .92rem; text-decoration: none; }
+    .hero { padding: 76px 0 48px; }
+    .hero-card { padding: clamp(26px, 5vw, 52px); border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(135deg, #14243a, #101a2b 70%); }
+    .eyebrow { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 10px 0 8px; font-size: clamp(2.35rem, 6vw, 4.1rem); line-height: 1.08; letter-spacing: -.04em; }
+    .subhead { max-width: 760px; margin: 14px 0 0; color: var(--muted); font-size: 1.08rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .chip { border: 1px solid #37615e; background: #13332f; color: #c6fff1; border-radius: 999px; padding: 5px 12px; font-size: .88rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 9px 16px; border-radius: 9px; background: var(--accent); color: #09201d; font-weight: 700; text-decoration: none; }
+    .button.secondary { background: var(--panel-raised); border: 1px solid var(--line); color: var(--text); }
+    main { padding-bottom: 52px; }
+    section { margin-top: 42px; scroll-margin-top: 76px; }
+    h2 { margin: 0 0 16px; font-size: 1.45rem; letter-spacing: -.015em; }
+    .section-intro { max-width: 760px; color: var(--muted); margin: -7px 0 18px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card { border: 1px solid var(--line); border-radius: 15px; background: var(--panel); padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .card p { margin: 0 0 12px; color: var(--muted); }
+    .card p:last-child { margin-bottom: 0; }
+    .tagline { color: var(--accent-2) !important; font-size: .9rem; }
+    .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .skills .card { padding: 18px 20px; }
+    .skills h3 { color: var(--accent); font-size: .92rem; text-transform: uppercase; letter-spacing: .06em; }
+    .skills p { margin: 0; }
+    .link-list { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+    .contact { display: flex; flex-wrap: wrap; gap: 12px 24px; color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 34px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 700px) {
+      .hero { padding-top: 34px; }
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .navlinks { gap: 10px 16px; }
+      .grid, .skills { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">Anshdeep Singh</a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#learning">Learning</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="wrap hero" id="home">
+    <div class="hero-card">
+      <div class="eyebrow">BCA · Artificial Intelligence &amp; Data Science</div>
+      <h1>Hi, I’m Anshdeep Singh.</h1>
+      <p class="subhead">I’m studying Artificial Intelligence and Data Science at K.R. Mangalam University in Gurugram. I’m building my foundations in Python, Linux, Git, and data science through coursework and practical projects.</p>
+      <div class="chips" aria-label="Current skills and interests">
+        <span class="chip">Python · Beginner</span>
+        <span class="chip">Linux &amp; Bash</span>
+        <span class="chip">Git &amp; GitHub</span>
+        <span class="chip">AI &amp; Data Science</span>
+      </div>
+      <div class="actions">
+        <a class="button" href="https://github.com/Anshdeeps1504/cse103-lab-LAB3">View CSE103 Lab</a>
+        <a class="button secondary" href="https://github.com/Anshdeeps1504/cse103-lab-LAB3/blob/main/my_resume_v1.pdf">View Resume PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About me</h2>
+      <div class="card">
+        <p>I’m a BCA student specialising in Artificial Intelligence and Data Science at K.R. Mangalam University. I’m interested in machine learning and data science, and I’m developing my programming and problem-solving skills through lab work and personal learning goals.</p>
+        <p>Expected graduation: <strong>2029</strong> · Gurugram, Haryana</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured projects</h2>
+      <p class="section-intro">Coursework and portfolio materials I’m building as I learn.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>CSE103 Lab — LAB 3</h3>
+          <p class="tagline">Python · Git · GitHub · Markdown</p>
+          <p>A lab repository for practicing GitHub workflows, repository organization, Linux fundamentals, Markdown documentation, and API interaction.</p>
+          <a href="https://github.com/Anshdeeps1504/cse103-lab-LAB3">Open the CSE103 repository →</a>
+        </article>
+        <article class="card">
+          <h3>Developer Portfolio</h3>
+          <p class="tagline">HTML · CSS · Markdown · GitHub</p>
+          <p>A central place for my learning roadmap, coding-platform progress, portfolio website, and project links.</p>
+          <a href="https://github.com/Anshdeeps1504/developer-portfolio">Open the portfolio repository →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I’m developing</h2>
+      <div class="skills">
+        <article class="card"><h3>Programming</h3><p>Python (Beginner), Bash and shell scripting</p></article>
+        <article class="card"><h3>Tools</h3><p>Git, GitHub, VS Code, Linux terminal</p></article>
+        <article class="card"><h3>Foundations</h3><p>File systems, process management, REST APIs, Markdown</p></article>
+        <article class="card"><h3>Areas of interest</h3><p>Artificial Intelligence, Machine Learning, Data Science</p></article>
+      </div>
+    </section>
+
+    <section id="learning">
+      <h2>Learning plan &amp; progress</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Six-semester roadmap</h3>
+          <p>My plan covers programming foundations, core computer science, data science, and an AI/ML specialisation.</p>
+          <a href="LEARNING_ROADMAP.md">Read my learning roadmap →</a>
+        </article>
+        <article class="card">
+          <h3>Coding-platform tracker</h3>
+          <p>I use this tracker to record actual profile links, attempted problems, and learning milestones.</p>
+          <a href="PROGRESS.md">View my progress tracker →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Connect</h2>
+      <div class="card contact">
+        <a href="https://github.com/Anshdeeps1504">GitHub</a>
+        <a href="https://www.linkedin.com/in/anshdeep-singh-4312a8412/">LinkedIn</a>
+        <a href="mailto:anshdeeps1504@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">Built with HTML and CSS · K.R. Mangalam University · Updated December 2026</div></footer>
+</body>
+</html>
