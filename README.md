@@ -1,4 +1,4 @@
-# Anshdeep Singh — Developer Portfolio
+# gaurvi — Developer Portfolio
 
 > BCA AI & Data Science Student | K.R. Mangalam University, Gurugram | Expected Graduation: 2029
 
