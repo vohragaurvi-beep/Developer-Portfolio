@@ -1,4 +1,4 @@
-# ANSHDEEP SINGH — SIX-SEMESTER LEARNING ROADMAP
+# Gaurvi — SIX-SEMESTER LEARNING ROADMAP
 
 **Programme:** BCA — Artificial Intelligence & Data Science  
 **University:** K.R. Mangalam University, Gurugram  
